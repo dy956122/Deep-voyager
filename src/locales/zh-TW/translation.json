@@ -1,0 +1,152 @@
+{
+  "common": {
+    "brand": "深航旅遊",
+    "search": "搜尋",
+    "cancel": "取消",
+    "confirm": "確認",
+    "save": "儲存",
+    "edit": "編輯",
+    "delete": "刪除",
+    "back": "返回",
+    "next": "下一步",
+    "submit": "送出",
+    "loading": "載入中...",
+    "noResults": "沒有找到結果"
+  },
+  "nav": {
+    "home": "首頁",
+    "flights": "航班檢視",
+    "orders": "訂購紀錄",
+    "profile": "會員中心",
+    "login": "登入 / 註冊",
+    "logout": "登出"
+  },
+  "home": {
+    "hero": {
+      "title": "探索世界，從這裡開始",
+      "subtitle": "最優惠的機票，最貼心的服務，讓每一次旅程都成為美好回憶"
+    },
+    "search": {
+      "from": "出發地",
+      "to": "目的地",
+      "date": "出發日期",
+      "passengers": "乘客人數",
+      "selectDeparture": "選擇出發地",
+      "selectDestination": "選擇目的地",
+      "searchFlights": "搜尋航班",
+      "passenger": "位"
+    },
+    "popularRoutes": {
+      "title": "熱門航線",
+      "from": "起價"
+    },
+    "features": {
+      "title": "為什麼選擇我們",
+      "quality": {
+        "title": "優質服務",
+        "desc": "提供最專業的客戶服務，確保您的每一次旅程都順心如意"
+      },
+      "price": {
+        "title": "最優價格",
+        "desc": "與各大航空公司合作，提供市場上最具競爭力的票價"
+      },
+      "security": {
+        "title": "安全保障",
+        "desc": "採用最先進的加密技術，保護您的個人資訊和交易安全"
+      }
+    }
+  },
+  "flights": {
+    "title": "航班檢視",
+    "subtitle": "找到最適合您的航班",
+    "filters": "篩選條件",
+    "sortBy": "排序方式",
+    "sortTime": "出發時間",
+    "sortPriceAsc": "價格：低到高",
+    "sortPriceDesc": "價格：高到低",
+    "found": "找到",
+    "flightsCount": "個航班",
+    "noFlights": "沒有找到航班",
+    "adjustFilters": "請嘗試調整搜尋條件",
+    "bookNow": "立即訂票",
+    "availableSeats": "個座位",
+    "all": "全部"
+  },
+  "booking": {
+    "title": "機票訂購",
+    "step1": "乘客資訊",
+    "step2": "確認付款",
+    "passengerInfo": "乘客資訊",
+    "firstName": "名字（英文）",
+    "lastName": "姓氏（英文）",
+    "email": "電子郵件",
+    "phone": "聯絡電話",
+    "passport": "護照號碼",
+    "paymentInfo": "付款資訊",
+    "demoNote": "此為示範版本，不會進行實際扣款。",
+    "clickToComplete": "點擊下方按鈕即可完成訂購。",
+    "confirmBooking": "確認訂購",
+    "passengerConfirm": "乘客資訊確認",
+    "name": "姓名",
+    "orderSummary": "訂單摘要",
+    "flight": "航班",
+    "airline": "航空公司",
+    "departure": "出發",
+    "arrival": "抵達",
+    "total": "總金額",
+    "noFlightSelected": "未選擇航班",
+    "pleaseSelectFlight": "請先選擇要訂購的航班",
+    "goToFlights": "前往航班檢視",
+    "nextPayment": "下一步：確認付款",
+    "previousStep": "返回上一步"
+  },
+  "orders": {
+    "title": "訂購紀錄",
+    "subtitle": "管理您的所有訂單",
+    "orderNumber": "訂單編號",
+    "bookingDate": "訂票日期",
+    "passenger": "乘客",
+    "status": {
+      "confirmed": "已確認",
+      "cancelled": "已取消",
+      "completed": "已完成"
+    },
+    "download": "下載電子機票",
+    "cancelOrder": "取消訂單",
+    "noOrders": "還沒有訂單",
+    "startBooking": "立即搜尋並預訂您的下一趟旅程",
+    "searchFlights": "搜尋航班"
+  },
+  "profile": {
+    "title": "會員中心",
+    "subtitle": "管理您的個人資訊",
+    "login": "會員登入",
+    "loginDesc": "登入以管理您的訂單和個人資訊",
+    "loginButton": "登入",
+    "demoNote": "此為示範版本，無需密碼即可登入",
+    "name": "姓名",
+    "frequentFlyer": "會員編號",
+    "notSet": "未設定",
+    "editProfile": "編輯資料"
+  },
+  "footer": {
+    "description": "您值得信賴的旅遊夥伴，提供最優質的航班訂票服務，讓每一次旅程都充滿美好回憶。",
+    "quickLinks": "快速連結",
+    "legal": "法律資訊",
+    "privacy": "隱私權政策",
+    "terms": "服務條款",
+    "contact": "聯絡我們",
+    "copyright": "深航旅遊 Deep Voyager. All rights reserved.",
+    "viewFlights": "查看航班"
+  },
+  "legal": {
+    "privacy": {
+      "title": "隱私權政策",
+      "lastUpdated": "最後更新"
+    },
+    "terms": {
+      "title": "服務條款",
+      "lastUpdated": "最後更新"
+    }
+  }
+}

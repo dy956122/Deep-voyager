@@ -1,0 +1,152 @@
+{
+    "common": {
+        "brand": "Deep Voyager",
+        "search": "Tìm kiếm",
+        "cancel": "Hủy",
+        "confirm": "Xác nhận",
+        "save": "Lưu",
+        "edit": "Chỉnh sửa",
+        "delete": "Xóa",
+        "back": "Quay lại",
+        "next": "Tiếp theo",
+        "submit": "Gửi",
+        "loading": "Đang tải...",
+        "noResults": "Không tìm thấy kết quả"
+    },
+    "nav": {
+        "home": "Trang chủ",
+        "flights": "Tìm chuyến bay",
+        "orders": "Lịch sử đặt vé",
+        "profile": "Tài khoản",
+        "login": "Đăng nhập / Đăng ký",
+        "logout": "Đăng xuất"
+    },
+    "home": {
+        "hero": {
+            "title": "Khám phá thế giới, bắt đầu từ đây",
+            "subtitle": "Vé máy bay giá tốt nhất, dịch vụ tận tâm, biến mỗi chuyến đi thành kỷ niệm đẹp"
+        },
+        "search": {
+            "from": "Từ",
+            "to": "Đến",
+            "date": "Ngày khởi hành",
+            "passengers": "Số hành khách",
+            "selectDeparture": "Chọn điểm đi",
+            "selectDestination": "Chọn điểm đến",
+            "searchFlights": "Tìm chuyến bay",
+            "passenger": "người"
+        },
+        "popularRoutes": {
+            "title": "Tuyến đường phổ biến",
+            "from": "Từ"
+        },
+        "features": {
+            "title": "Tại sao chọn chúng tôi",
+            "quality": {
+                "title": "Dịch vụ chất lượng",
+                "desc": "Dịch vụ khách hàng chuyên nghiệp nhất, đảm bảo mọi chuyến đi thuận lợi"
+            },
+            "price": {
+                "title": "Giá tốt nhất",
+                "desc": "Hợp tác với các hãng hàng không lớn, cung cấp giá cạnh tranh nhất"
+            },
+            "security": {
+                "title": "Bảo mật an toàn",
+                "desc": "Công nghệ mã hóa tiên tiến, bảo vệ thông tin cá nhân và giao dịch"
+            }
+        }
+    },
+    "flights": {
+        "title": "Tìm chuyến bay",
+        "subtitle": "Tìm chuyến bay phù hợp với bạn",
+        "filters": "Bộ lọc",
+        "sortBy": "Sắp xếp theo",
+        "sortTime": "Giờ khởi hành",
+        "sortPriceAsc": "Giá: Thấp đến cao",
+        "sortPriceDesc": "Giá: Cao đến thấp",
+        "found": "Tìm thấy",
+        "flightsCount": "chuyến bay",
+        "noFlights": "Không tìm thấy chuyến bay",
+        "adjustFilters": "Vui lòng điều chỉnh tiêu chí tìm kiếm",
+        "bookNow": "Đặt ngay",
+        "availableSeats": "ghế trống",
+        "all": "Tất cả"
+    },
+    "booking": {
+        "title": "Đặt vé máy bay",
+        "step1": "Thông tin hành khách",
+        "step2": "Xác nhận thanh toán",
+        "passengerInfo": "Thông tin hành khách",
+        "firstName": "Tên (tiếng Anh)",
+        "lastName": "Họ (tiếng Anh)",
+        "email": "Email",
+        "phone": "Số điện thoại",
+        "passport": "Số hộ chiếu",
+        "paymentInfo": "Thông tin thanh toán",
+        "demoNote": "Đây là phiên bản demo. Không có giao dịch thực tế.",
+        "clickToComplete": "Nhấp vào nút bên dưới để hoàn tất đặt vé.",
+        "confirmBooking": "Xác nhận đặt vé",
+        "passengerConfirm": "Xác nhận thông tin hành khách",
+        "name": "Tên",
+        "orderSummary": "Tóm tắt đơn hàng",
+        "flight": "Chuyến bay",
+        "airline": "Hãng hàng không",
+        "departure": "Khởi hành",
+        "arrival": "Đến nơi",
+        "total": "Tổng cộng",
+        "noFlightSelected": "Chưa chọn chuyến bay",
+        "pleaseSelectFlight": "Vui lòng chọn chuyến bay để đặt",
+        "goToFlights": "Đến tìm chuyến bay",
+        "nextPayment": "Tiếp theo: Xác nhận thanh toán",
+        "previousStep": "Bước trước"
+    },
+    "orders": {
+        "title": "Lịch sử đặt vé",
+        "subtitle": "Quản lý tất cả đơn đặt vé",
+        "orderNumber": "Mã đơn hàng",
+        "bookingDate": "Ngày đặt",
+        "passenger": "Hành khách",
+        "status": {
+            "confirmed": "Đã xác nhận",
+            "cancelled": "Đã hủy",
+            "completed": "Hoàn thành"
+        },
+        "download": "Tải vé điện tử",
+        "cancelOrder": "Hủy đơn hàng",
+        "noOrders": "Chưa có đơn hàng",
+        "startBooking": "Tìm kiếm và đặt chuyến đi tiếp theo của bạn ngay",
+        "searchFlights": "Tìm chuyến bay"
+    },
+    "profile": {
+        "title": "Tài khoản",
+        "subtitle": "Quản lý thông tin cá nhân",
+        "login": "Đăng nhập thành viên",
+        "loginDesc": "Đăng nhập để quản lý đơn đặt vé và thông tin cá nhân",
+        "loginButton": "Đăng nhập",
+        "demoNote": "Đây là phiên bản demo. Không cần mật khẩu",
+        "name": "Tên",
+        "frequentFlyer": "Mã thành viên",
+        "notSet": "Chưa thiết lập",
+        "editProfile": "Chỉnh sửa hồ sơ"
+    },
+    "footer": {
+        "description": "Đối tác du lịch đáng tin cậy của bạn, cung cấp dịch vụ đặt vé máy bay chất lượng cao, biến mỗi chuyến đi thành kỷ niệm đẹp.",
+        "quickLinks": "Liên kết nhanh",
+        "legal": "Thông tin pháp lý",
+        "privacy": "Chính sách bảo mật",
+        "terms": "Điều khoản dịch vụ",
+        "contact": "Liên hệ",
+        "copyright": "Deep Voyager. Bảo lưu mọi quyền.",
+        "viewFlights": "Xem chuyến bay"
+    },
+    "legal": {
+        "privacy": {
+            "title": "Chính sách bảo mật",
+            "lastUpdated": "Cập nhật lần cuối"
+        },
+        "terms": {
+            "title": "Điều khoản dịch vụ",
+            "lastUpdated": "Cập nhật lần cuối"
+        }
+    }
+}

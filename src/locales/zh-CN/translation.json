@@ -1,0 +1,152 @@
+{
+    "common": {
+        "brand": "深航旅游",
+        "search": "搜索",
+        "cancel": "取消",
+        "confirm": "确认",
+        "save": "保存",
+        "edit": "编辑",
+        "delete": "删除",
+        "back": "返回",
+        "next": "下一步",
+        "submit": "提交",
+        "loading": "加载中...",
+        "noResults": "没有找到结果"
+    },
+    "nav": {
+        "home": "首页",
+        "flights": "航班查询",
+        "orders": "订单记录",
+        "profile": "会员中心",
+        "login": "登录 / 注册",
+        "logout": "退出"
+    },
+    "home": {
+        "hero": {
+            "title": "探索世界，从这里开始",
+            "subtitle": "最优惠的机票，最贴心的服务，让每一次旅程都成为美好回忆"
+        },
+        "search": {
+            "from": "出发地",
+            "to": "目的地",
+            "date": "出发日期",
+            "passengers": "乘客人数",
+            "selectDeparture": "选择出发地",
+            "selectDestination": "选择目的地",
+            "searchFlights": "搜索航班",
+            "passenger": "位"
+        },
+        "popularRoutes": {
+            "title": "热门航线",
+            "from": "起价"
+        },
+        "features": {
+            "title": "为什么选择我们",
+            "quality": {
+                "title": "优质服务",
+                "desc": "提供最专业的客户服务，确保您的每一次旅程都顺心如意"
+            },
+            "price": {
+                "title": "最优价格",
+                "desc": "与各大航空公司合作，提供市场上最具竞争力的票价"
+            },
+            "security": {
+                "title": "安全保障",
+                "desc": "采用最先进的加密技术，保护您的个人信息和交易安全"
+            }
+        }
+    },
+    "flights": {
+        "title": "航班查询",
+        "subtitle": "找到最适合您的航班",
+        "filters": "筛选条件",
+        "sortBy": "排序方式",
+        "sortTime": "出发时间",
+        "sortPriceAsc": "价格：低到高",
+        "sortPriceDesc": "价格：高到低",
+        "found": "找到",
+        "flightsCount": "个航班",
+        "noFlights": "没有找到航班",
+        "adjustFilters": "请尝试调整搜索条件",
+        "bookNow": "立即订票",
+        "availableSeats": "个座位",
+        "all": "全部"
+    },
+    "booking": {
+        "title": "机票预订",
+        "step1": "乘客信息",
+        "step2": "确认付款",
+        "passengerInfo": "乘客信息",
+        "firstName": "名字（英文）",
+        "lastName": "姓氏（英文）",
+        "email": "电子邮箱",
+        "phone": "联系电话",
+        "passport": "护照号码",
+        "paymentInfo": "付款信息",
+        "demoNote": "此为演示版本，不会进行实际扣款。",
+        "clickToComplete": "点击下方按钮即可完成预订。",
+        "confirmBooking": "确认预订",
+        "passengerConfirm": "乘客信息确认",
+        "name": "姓名",
+        "orderSummary": "订单摘要",
+        "flight": "航班",
+        "airline": "航空公司",
+        "departure": "出发",
+        "arrival": "到达",
+        "total": "总金额",
+        "noFlightSelected": "未选择航班",
+        "pleaseSelectFlight": "请先选择要预订的航班",
+        "goToFlights": "前往航班查询",
+        "nextPayment": "下一步：确认付款",
+        "previousStep": "返回上一步"
+    },
+    "orders": {
+        "title": "订单记录",
+        "subtitle": "管理您的所有订单",
+        "orderNumber": "订单编号",
+        "bookingDate": "预订日期",
+        "passenger": "乘客",
+        "status": {
+            "confirmed": "已确认",
+            "cancelled": "已取消",
+            "completed": "已完成"
+        },
+        "download": "下载电子机票",
+        "cancelOrder": "取消订单",
+        "noOrders": "还没有订单",
+        "startBooking": "立即搜索并预订您的下一趟旅程",
+        "searchFlights": "搜索航班"
+    },
+    "profile": {
+        "title": "会员中心",
+        "subtitle": "管理您的个人信息",
+        "login": "会员登录",
+        "loginDesc": "登录以管理您的订单和个人信息",
+        "loginButton": "登录",
+        "demoNote": "此为演示版本，无需密码即可登录",
+        "name": "姓名",
+        "frequentFlyer": "会员编号",
+        "notSet": "未设置",
+        "editProfile": "编辑资料"
+    },
+    "footer": {
+        "description": "您值得信赖的旅游伙伴，提供最优质的航班预订服务，让每一次旅程都充满美好回忆。",
+        "quickLinks": "快速链接",
+        "legal": "法律信息",
+        "privacy": "隐私政策",
+        "terms": "服务条款",
+        "contact": "联系我们",
+        "copyright": "深航旅游 Deep Voyager. All rights reserved.",
+        "viewFlights": "查看航班"
+    },
+    "legal": {
+        "privacy": {
+            "title": "隐私政策",
+            "lastUpdated": "最后更新"
+        },
+        "terms": {
+            "title": "服务条款",
+            "lastUpdated": "最后更新"
+        }
+    }
+}

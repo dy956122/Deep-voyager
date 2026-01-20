@@ -1,0 +1,214 @@
+.profile-page {
+    padding: var(--space-12) 0;
+    min-height: 100vh;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: var(--space-12);
+}
+
+.page-header h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-3);
+    font-size: 3rem;
+    margin-bottom: var(--space-2);
+    background: linear-gradient(135deg, var(--primary-600), var(--accent-500));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.page-header p {
+    font-size: 1.125rem;
+    color: var(--neutral-600);
+    margin: 0;
+}
+
+/* Login Section */
+.login-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+}
+
+.login-card {
+    max-width: 450px;
+    width: 100%;
+    padding: var(--space-10);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: var(--space-8);
+}
+
+.login-header svg {
+    color: var(--primary-600);
+    margin-bottom: var(--space-4);
+}
+
+.login-header h2 {
+    font-size: 2rem;
+    margin-bottom: var(--space-3);
+    color: var(--neutral-900);
+}
+
+.login-header p {
+    color: var(--neutral-600);
+    margin: 0;
+}
+
+.login-note {
+    margin-top: var(--space-6);
+    padding: var(--space-4);
+    background: var(--primary-50);
+    border-radius: var(--radius-md);
+    text-align: center;
+}
+
+.login-note p {
+    margin: 0;
+    color: var(--primary-800);
+    font-size: 0.875rem;
+}
+
+/* Profile Content */
+.profile-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.profile-card {
+    padding: var(--space-8);
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-6);
+    padding-bottom: var(--space-6);
+    margin-bottom: var(--space-6);
+    border-bottom: 2px solid var(--primary-100);
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: var(--radius-full);
+    background: linear-gradient(135deg, var(--primary-500), var(--primary-600));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.profile-identity h2 {
+    font-size: 1.75rem;
+    margin-bottom: var(--space-1);
+    color: var(--neutral-900);
+}
+
+.profile-identity p {
+    color: var(--neutral-600);
+    margin: 0;
+}
+
+/* Profile Details */
+.profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-4);
+    background: var(--neutral-50);
+    border-radius: var(--radius-lg);
+    transition: all var(--transition-fast);
+}
+
+.detail-row:hover {
+    background: var(--neutral-100);
+}
+
+.detail-label {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-weight: 600;
+    color: var(--neutral-700);
+}
+
+.detail-value {
+    font-weight: 500;
+    color: var(--neutral-900);
+}
+
+.profile-actions {
+    display: flex;
+    gap: var(--space-4);
+    margin-top: var(--space-8);
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--neutral-200);
+}
+
+.profile-actions .btn {
+    flex: 1;
+}
+
+/* Edit Form */
+.edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+}
+
+.form-actions {
+    display: flex;
+    gap: var(--space-4);
+    margin-top: var(--space-6);
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--neutral-200);
+}
+
+.form-actions .btn {
+    flex: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 2.25rem;
+    }
+
+    .login-card {
+        padding: var(--space-6);
+    }
+
+    .profile-card {
+        padding: var(--space-6);
+    }
+
+    .profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .detail-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-2);
+    }
+
+    .profile-actions,
+    .form-actions {
+        flex-direction: column;
+    }
+}

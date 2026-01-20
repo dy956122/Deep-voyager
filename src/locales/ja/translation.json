@@ -1,0 +1,152 @@
+{
+    "common": {
+        "brand": "ディープボイジャー",
+        "search": "検索",
+        "cancel": "キャンセル",
+        "confirm": "確認",
+        "save": "保存",
+        "edit": "編集",
+        "delete": "削除",
+        "back": "戻る",
+        "next": "次へ",
+        "submit": "送信",
+        "loading": "読み込み中...",
+        "noResults": "結果が見つかりません"
+    },
+    "nav": {
+        "home": "ホーム",
+        "flights": "フライト検索",
+        "orders": "予約履歴",
+        "profile": "マイページ",
+        "login": "ログイン / 登録",
+        "logout": "ログアウト"
+    },
+    "home": {
+        "hero": {
+            "title": "世界を探索、ここから始まる",
+            "subtitle": "最もお得な航空券、最高のサービスで、すべての旅を素晴らしい思い出に"
+        },
+        "search": {
+            "from": "出発地",
+            "to": "目的地",
+            "date": "出発日",
+            "passengers": "乗客数",
+            "selectDeparture": "出発地を選択",
+            "selectDestination": "目的地を選択",
+            "searchFlights": "フライト検索",
+            "passenger": "名"
+        },
+        "popularRoutes": {
+            "title": "人気路線",
+            "from": "から"
+        },
+        "features": {
+            "title": "選ばれる理由",
+            "quality": {
+                "title": "高品質サービス",
+                "desc": "最も専門的なカスタマーサービスで、すべての旅を快適に"
+            },
+            "price": {
+                "title": "最安値保証",
+                "desc": "主要航空会社との提携により、市場で最も競争力のある価格を提供"
+            },
+            "security": {
+                "title": "安全保障",
+                "desc": "最先端の暗号化技術で、お客様の個人情報と取引を保護"
+            }
+        }
+    },
+    "flights": {
+        "title": "フライト検索",
+        "subtitle": "最適なフライトを見つける",
+        "filters": "絞り込み",
+        "sortBy": "並び替え",
+        "sortTime": "出発時刻",
+        "sortPriceAsc": "価格：安い順",
+        "sortPriceDesc": "価格：高い順",
+        "found": "見つかりました",
+        "flightsCount": "件のフライト",
+        "noFlights": "フライトが見つかりません",
+        "adjustFilters": "検索条件を調整してください",
+        "bookNow": "今すぐ予約",
+        "availableSeats": "席利用可能",
+        "all": "すべて"
+    },
+    "booking": {
+        "title": "航空券予約",
+        "step1": "乗客情報",
+        "step2": "支払い確認",
+        "passengerInfo": "乗客情報",
+        "firstName": "名（英語）",
+        "lastName": "姓（英語）",
+        "email": "メールアドレス",
+        "phone": "電話番号",
+        "passport": "パスポート番号",
+        "paymentInfo": "支払い情報",
+        "demoNote": "これはデモ版です。実際の請求は発生しません。",
+        "clickToComplete": "下のボタンをクリックして予約を完了してください。",
+        "confirmBooking": "予約確定",
+        "passengerConfirm": "乗客情報確認",
+        "name": "氏名",
+        "orderSummary": "予約概要",
+        "flight": "フライト",
+        "airline": "航空会社",
+        "departure": "出発",
+        "arrival": "到着",
+        "total": "合計",
+        "noFlightSelected": "フライト未選択",
+        "pleaseSelectFlight": "予約するフライトを選択してください",
+        "goToFlights": "フライト検索へ",
+        "nextPayment": "次へ：支払い確認",
+        "previousStep": "前のステップへ"
+    },
+    "orders": {
+        "title": "予約履歴",
+        "subtitle": "すべての予約を管理",
+        "orderNumber": "予約番号",
+        "bookingDate": "予約日",
+        "passenger": "乗客",
+        "status": {
+            "confirmed": "確認済み",
+            "cancelled": "キャンセル済み",
+            "completed": "完了"
+        },
+        "download": "Eチケットをダウンロード",
+        "cancelOrder": "予約をキャンセル",
+        "noOrders": "予約がありません",
+        "startBooking": "今すぐ次の旅を検索・予約",
+        "searchFlights": "フライト検索"
+    },
+    "profile": {
+        "title": "マイページ",
+        "subtitle": "個人情報を管理",
+        "login": "会員ログイン",
+        "loginDesc": "ログインして予約と個人情報を管理",
+        "loginButton": "ログイン",
+        "demoNote": "これはデモ版です。パスワード不要でログインできます",
+        "name": "氏名",
+        "frequentFlyer": "会員番号",
+        "notSet": "未設定",
+        "editProfile": "プロフィール編集"
+    },
+    "footer": {
+        "description": "信頼できる旅行パートナーとして、最高品質の航空券予約サービスを提供し、すべての旅を素晴らしい思い出にします。",
+        "quickLinks": "クイックリンク",
+        "legal": "法的情報",
+        "privacy": "プライバシーポリシー",
+        "terms": "利用規約",
+        "contact": "お問い合わせ",
+        "copyright": "ディープボイジャー. All rights reserved.",
+        "viewFlights": "フライトを見る"
+    },
+    "legal": {
+        "privacy": {
+            "title": "プライバシーポリシー",
+            "lastUpdated": "最終更新"
+        },
+        "terms": {
+            "title": "利用規約",
+            "lastUpdated": "最終更新"
+        }
+    }
+}

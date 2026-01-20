@@ -1,0 +1,152 @@
+{
+    "common": {
+        "brand": "Deep Voyager",
+        "search": "Rechercher",
+        "cancel": "Annuler",
+        "confirm": "Confirmer",
+        "save": "Enregistrer",
+        "edit": "Modifier",
+        "delete": "Supprimer",
+        "back": "Retour",
+        "next": "Suivant",
+        "submit": "Soumettre",
+        "loading": "Chargement...",
+        "noResults": "Aucun résultat trouvé"
+    },
+    "nav": {
+        "home": "Accueil",
+        "flights": "Vols",
+        "orders": "Mes réservations",
+        "profile": "Profil",
+        "login": "Connexion / Inscription",
+        "logout": "Déconnexion"
+    },
+    "home": {
+        "hero": {
+            "title": "Explorez le monde, commencez ici",
+            "subtitle": "Les meilleures offres de vols, un service exceptionnel, faisant de chaque voyage un merveilleux souvenir"
+        },
+        "search": {
+            "from": "De",
+            "to": "À",
+            "date": "Date de départ",
+            "passengers": "Passagers",
+            "selectDeparture": "Sélectionner le départ",
+            "selectDestination": "Sélectionner la destination",
+            "searchFlights": "Rechercher des vols",
+            "passenger": ""
+        },
+        "popularRoutes": {
+            "title": "Routes populaires",
+            "from": "À partir de"
+        },
+        "features": {
+            "title": "Pourquoi nous choisir",
+            "quality": {
+                "title": "Service de qualité",
+                "desc": "Service client professionnel garantissant que chaque voyage se déroule sans encombre"
+            },
+            "price": {
+                "title": "Meilleurs prix",
+                "desc": "Partenariat avec les grandes compagnies aériennes pour offrir les tarifs les plus compétitifs"
+            },
+            "security": {
+                "title": "Sécurité garantie",
+                "desc": "Technologie de cryptage avancée protégeant vos informations personnelles et transactions"
+            }
+        }
+    },
+    "flights": {
+        "title": "Recherche de vols",
+        "subtitle": "Trouvez le vol parfait pour vous",
+        "filters": "Filtres",
+        "sortBy": "Trier par",
+        "sortTime": "Heure de départ",
+        "sortPriceAsc": "Prix : Bas à élevé",
+        "sortPriceDesc": "Prix : Élevé à bas",
+        "found": "Trouvé",
+        "flightsCount": "vols",
+        "noFlights": "Aucun vol trouvé",
+        "adjustFilters": "Veuillez ajuster vos critères de recherche",
+        "bookNow": "Réserver maintenant",
+        "availableSeats": "sièges disponibles",
+        "all": "Tous"
+    },
+    "booking": {
+        "title": "Réservation de vol",
+        "step1": "Informations passager",
+        "step2": "Confirmer le paiement",
+        "passengerInfo": "Informations passager",
+        "firstName": "Prénom",
+        "lastName": "Nom",
+        "email": "E-mail",
+        "phone": "Téléphone",
+        "passport": "Numéro de passeport",
+        "paymentInfo": "Informations de paiement",
+        "demoNote": "Ceci est une version de démonstration. Aucun frais réel ne sera appliqué.",
+        "clickToComplete": "Cliquez sur le bouton ci-dessous pour terminer votre réservation.",
+        "confirmBooking": "Confirmer la réservation",
+        "passengerConfirm": "Confirmation des informations passager",
+        "name": "Nom",
+        "orderSummary": "Récapitulatif de commande",
+        "flight": "Vol",
+        "airline": "Compagnie aérienne",
+        "departure": "Départ",
+        "arrival": "Arrivée",
+        "total": "Total",
+        "noFlightSelected": "Aucun vol sélectionné",
+        "pleaseSelectFlight": "Veuillez sélectionner un vol à réserver",
+        "goToFlights": "Aller aux vols",
+        "nextPayment": "Suivant : Confirmer le paiement",
+        "previousStep": "Étape précédente"
+    },
+    "orders": {
+        "title": "Mes réservations",
+        "subtitle": "Gérer toutes vos réservations",
+        "orderNumber": "Numéro de commande",
+        "bookingDate": "Date de réservation",
+        "passenger": "Passager",
+        "status": {
+            "confirmed": "Confirmé",
+            "cancelled": "Annulé",
+            "completed": "Terminé"
+        },
+        "download": "Télécharger le billet électronique",
+        "cancelOrder": "Annuler la commande",
+        "noOrders": "Aucune commande pour le moment",
+        "startBooking": "Recherchez et réservez votre prochain voyage maintenant",
+        "searchFlights": "Rechercher des vols"
+    },
+    "profile": {
+        "title": "Mon profil",
+        "subtitle": "Gérer vos informations personnelles",
+        "login": "Connexion membre",
+        "loginDesc": "Connectez-vous pour gérer vos commandes et informations personnelles",
+        "loginButton": "Se connecter",
+        "demoNote": "Ceci est une version de démonstration. Aucun mot de passe requis",
+        "name": "Nom",
+        "frequentFlyer": "Numéro de membre",
+        "notSet": "Non défini",
+        "editProfile": "Modifier le profil"
+    },
+    "footer": {
+        "description": "Votre partenaire de voyage de confiance, offrant des services de réservation de vols premium pour rendre chaque voyage mémorable.",
+        "quickLinks": "Liens rapides",
+        "legal": "Juridique",
+        "privacy": "Politique de confidentialité",
+        "terms": "Conditions d'utilisation",
+        "contact": "Nous contacter",
+        "copyright": "Deep Voyager. Tous droits réservés.",
+        "viewFlights": "Voir les vols"
+    },
+    "legal": {
+        "privacy": {
+            "title": "Politique de confidentialité",
+            "lastUpdated": "Dernière mise à jour"
+        },
+        "terms": {
+            "title": "Conditions d'utilisation",
+            "lastUpdated": "Dernière mise à jour"
+        }
+    }
+}

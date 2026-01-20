@@ -1,0 +1,118 @@
+.language-switcher {
+    position: relative;
+    display: inline-block;
+}
+
+.language-button {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius-full);
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.language-button:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.current-lang {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: 0.875rem;
+}
+
+.language-dropdown {
+    position: absolute;
+    top: calc(100% + var(--space-2));
+    right: 0;
+    background: white;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+    min-width: 200px;
+    max-height: 400px;
+    overflow-y: auto;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all var(--transition-base);
+    z-index: 1000;
+}
+
+.language-switcher:hover .language-dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.language-option {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    width: 100%;
+    padding: var(--space-3) var(--space-4);
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    transition: background var(--transition-fast);
+    color: var(--neutral-800);
+}
+
+.language-option:hover {
+    background: var(--neutral-100);
+}
+
+.language-option.active {
+    background: var(--primary-50);
+    color: var(--primary-700);
+    font-weight: 600;
+}
+
+.lang-flag {
+    font-size: 1.25rem;
+}
+
+.lang-name {
+    font-size: 0.875rem;
+}
+
+/* Scrollbar styling */
+.language-dropdown::-webkit-scrollbar {
+    width: 6px;
+}
+
+.language-dropdown::-webkit-scrollbar-track {
+    background: var(--neutral-100);
+    border-radius: var(--radius-lg);
+}
+
+.language-dropdown::-webkit-scrollbar-thumb {
+    background: var(--neutral-400);
+    border-radius: var(--radius-lg);
+}
+
+.language-dropdown::-webkit-scrollbar-thumb:hover {
+    background: var(--neutral-500);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .current-lang {
+        max-width: 100px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .language-dropdown {
+        right: auto;
+        left: 0;
+    }
+}

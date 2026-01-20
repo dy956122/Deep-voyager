@@ -1,0 +1,152 @@
+{
+    "common": {
+        "brand": "Deep Voyager",
+        "search": "Search",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "save": "Save",
+        "edit": "Edit",
+        "delete": "Delete",
+        "back": "Back",
+        "next": "Next",
+        "submit": "Submit",
+        "loading": "Loading...",
+        "noResults": "No results found"
+    },
+    "nav": {
+        "home": "Home",
+        "flights": "Flights",
+        "orders": "My Orders",
+        "profile": "Profile",
+        "login": "Sign In / Sign Up",
+        "logout": "Sign Out"
+    },
+    "home": {
+        "hero": {
+            "title": "Explore the World, Start Here",
+            "subtitle": "Best flight deals, exceptional service, making every journey a wonderful memory"
+        },
+        "search": {
+            "from": "From",
+            "to": "To",
+            "date": "Departure Date",
+            "passengers": "Passengers",
+            "selectDeparture": "Select departure",
+            "selectDestination": "Select destination",
+            "searchFlights": "Search Flights",
+            "passenger": ""
+        },
+        "popularRoutes": {
+            "title": "Popular Routes",
+            "from": "From"
+        },
+        "features": {
+            "title": "Why Choose Us",
+            "quality": {
+                "title": "Quality Service",
+                "desc": "Professional customer service ensuring every journey is smooth and pleasant"
+            },
+            "price": {
+                "title": "Best Prices",
+                "desc": "Partnership with major airlines to offer the most competitive fares"
+            },
+            "security": {
+                "title": "Security Assurance",
+                "desc": "Advanced encryption technology protecting your personal information and transactions"
+            }
+        }
+    },
+    "flights": {
+        "title": "Flight Search",
+        "subtitle": "Find the perfect flight for you",
+        "filters": "Filters",
+        "sortBy": "Sort By",
+        "sortTime": "Departure Time",
+        "sortPriceAsc": "Price: Low to High",
+        "sortPriceDesc": "Price: High to Low",
+        "found": "Found",
+        "flightsCount": "flights",
+        "noFlights": "No flights found",
+        "adjustFilters": "Please try adjusting your search criteria",
+        "bookNow": "Book Now",
+        "availableSeats": "seats available",
+        "all": "All"
+    },
+    "booking": {
+        "title": "Flight Booking",
+        "step1": "Passenger Information",
+        "step2": "Confirm Payment",
+        "passengerInfo": "Passenger Information",
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "email": "Email",
+        "phone": "Phone Number",
+        "passport": "Passport Number",
+        "paymentInfo": "Payment Information",
+        "demoNote": "This is a demo version. No actual charges will be made.",
+        "clickToComplete": "Click the button below to complete your booking.",
+        "confirmBooking": "Confirm Booking",
+        "passengerConfirm": "Passenger Information Confirmation",
+        "name": "Name",
+        "orderSummary": "Order Summary",
+        "flight": "Flight",
+        "airline": "Airline",
+        "departure": "Departure",
+        "arrival": "Arrival",
+        "total": "Total",
+        "noFlightSelected": "No Flight Selected",
+        "pleaseSelectFlight": "Please select a flight to book",
+        "goToFlights": "Go to Flights",
+        "nextPayment": "Next: Confirm Payment",
+        "previousStep": "Previous Step"
+    },
+    "orders": {
+        "title": "My Orders",
+        "subtitle": "Manage all your bookings",
+        "orderNumber": "Order Number",
+        "bookingDate": "Booking Date",
+        "passenger": "Passenger",
+        "status": {
+            "confirmed": "Confirmed",
+            "cancelled": "Cancelled",
+            "completed": "Completed"
+        },
+        "download": "Download E-Ticket",
+        "cancelOrder": "Cancel Order",
+        "noOrders": "No orders yet",
+        "startBooking": "Search and book your next journey now",
+        "searchFlights": "Search Flights"
+    },
+    "profile": {
+        "title": "My Profile",
+        "subtitle": "Manage your personal information",
+        "login": "Member Login",
+        "loginDesc": "Sign in to manage your orders and personal information",
+        "loginButton": "Sign In",
+        "demoNote": "This is a demo version. No password required",
+        "name": "Name",
+        "frequentFlyer": "Member ID",
+        "notSet": "Not Set",
+        "editProfile": "Edit Profile"
+    },
+    "footer": {
+        "description": "Your trusted travel partner, providing premium flight booking services to make every journey memorable.",
+        "quickLinks": "Quick Links",
+        "legal": "Legal",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "contact": "Contact Us",
+        "copyright": "Deep Voyager. All rights reserved.",
+        "viewFlights": "View Flights"
+    },
+    "legal": {
+        "privacy": {
+            "title": "Privacy Policy",
+            "lastUpdated": "Last Updated"
+        },
+        "terms": {
+            "title": "Terms of Service",
+            "lastUpdated": "Last Updated"
+        }
+    }
+}

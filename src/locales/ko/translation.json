@@ -1,0 +1,152 @@
+{
+    "common": {
+        "brand": "딥 보이저",
+        "search": "검색",
+        "cancel": "취소",
+        "confirm": "확인",
+        "save": "저장",
+        "edit": "편집",
+        "delete": "삭제",
+        "back": "뒤로",
+        "next": "다음",
+        "submit": "제출",
+        "loading": "로딩 중...",
+        "noResults": "결과를 찾을 수 없습니다"
+    },
+    "nav": {
+        "home": "홈",
+        "flights": "항공편 검색",
+        "orders": "예약 내역",
+        "profile": "마이페이지",
+        "login": "로그인 / 회원가입",
+        "logout": "로그아웃"
+    },
+    "home": {
+        "hero": {
+            "title": "세계를 탐험하다, 여기서 시작",
+            "subtitle": "최고의 항공권 가격과 최상의 서비스로 모든 여정을 아름다운 추억으로"
+        },
+        "search": {
+            "from": "출발지",
+            "to": "도착지",
+            "date": "출발일",
+            "passengers": "승객 수",
+            "selectDeparture": "출발지 선택",
+            "selectDestination": "도착지 선택",
+            "searchFlights": "항공편 검색",
+            "passenger": "명"
+        },
+        "popularRoutes": {
+            "title": "인기 노선",
+            "from": "부터"
+        },
+        "features": {
+            "title": "왜 저희를 선택해야 할까요",
+            "quality": {
+                "title": "우수한 서비스",
+                "desc": "가장 전문적인 고객 서비스로 모든 여정이 편안하도록"
+            },
+            "price": {
+                "title": "최저가 보장",
+                "desc": "주요 항공사와의 파트너십으로 시장에서 가장 경쟁력 있는 가격 제공"
+            },
+            "security": {
+                "title": "안전 보장",
+                "desc": "최첨단 암호화 기술로 개인정보와 거래를 보호"
+            }
+        }
+    },
+    "flights": {
+        "title": "항공편 검색",
+        "subtitle": "완벽한 항공편 찾기",
+        "filters": "필터",
+        "sortBy": "정렬",
+        "sortTime": "출발 시간",
+        "sortPriceAsc": "가격: 낮은순",
+        "sortPriceDesc": "가격: 높은순",
+        "found": "찾았습니다",
+        "flightsCount": "개의 항공편",
+        "noFlights": "항공편을 찾을 수 없습니다",
+        "adjustFilters": "검색 조건을 조정해 주세요",
+        "bookNow": "지금 예약",
+        "availableSeats": "석 이용 가능",
+        "all": "전체"
+    },
+    "booking": {
+        "title": "항공권 예약",
+        "step1": "승객 정보",
+        "step2": "결제 확인",
+        "passengerInfo": "승객 정보",
+        "firstName": "이름 (영문)",
+        "lastName": "성 (영문)",
+        "email": "이메일",
+        "phone": "전화번호",
+        "passport": "여권 번호",
+        "paymentInfo": "결제 정보",
+        "demoNote": "데모 버전입니다. 실제 결제가 이루어지지 않습니다.",
+        "clickToComplete": "아래 버튼을 클릭하여 예약을 완료하세요.",
+        "confirmBooking": "예약 확정",
+        "passengerConfirm": "승객 정보 확인",
+        "name": "이름",
+        "orderSummary": "주문 요약",
+        "flight": "항공편",
+        "airline": "항공사",
+        "departure": "출발",
+        "arrival": "도착",
+        "total": "총액",
+        "noFlightSelected": "선택된 항공편 없음",
+        "pleaseSelectFlight": "예약할 항공편을 선택해 주세요",
+        "goToFlights": "항공편 검색으로",
+        "nextPayment": "다음: 결제 확인",
+        "previousStep": "이전 단계"
+    },
+    "orders": {
+        "title": "예약 내역",
+        "subtitle": "모든 예약 관리",
+        "orderNumber": "주문 번호",
+        "bookingDate": "예약일",
+        "passenger": "승객",
+        "status": {
+            "confirmed": "확인됨",
+            "cancelled": "취소됨",
+            "completed": "완료"
+        },
+        "download": "전자 티켓 다운로드",
+        "cancelOrder": "주문 취소",
+        "noOrders": "아직 주문이 없습니다",
+        "startBooking": "지금 다음 여정을 검색하고 예약하세요",
+        "searchFlights": "항공편 검색"
+    },
+    "profile": {
+        "title": "마이페이지",
+        "subtitle": "개인 정보 관리",
+        "login": "회원 로그인",
+        "loginDesc": "로그인하여 예약과 개인 정보를 관리하세요",
+        "loginButton": "로그인",
+        "demoNote": "데모 버전입니다. 비밀번호 없이 로그인 가능합니다",
+        "name": "이름",
+        "frequentFlyer": "회원 번호",
+        "notSet": "미설정",
+        "editProfile": "프로필 편집"
+    },
+    "footer": {
+        "description": "신뢰할 수 있는 여행 파트너로서 최고 품질의 항공권 예약 서비스를 제공하여 모든 여정을 아름다운 추억으로 만듭니다.",
+        "quickLinks": "빠른 링크",
+        "legal": "법적 정보",
+        "privacy": "개인정보 처리방침",
+        "terms": "서비스 약관",
+        "contact": "문의하기",
+        "copyright": "딥 보이저 Deep Voyager. All rights reserved.",
+        "viewFlights": "항공편 보기"
+    },
+    "legal": {
+        "privacy": {
+            "title": "개인정보 처리방침",
+            "lastUpdated": "최종 업데이트"
+        },
+        "terms": {
+            "title": "서비스 약관",
+            "lastUpdated": "최종 업데이트"
+        }
+    }
+}
